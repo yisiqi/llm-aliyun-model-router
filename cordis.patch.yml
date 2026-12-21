@@ -1,0 +1,10 @@
+# Bundle base layer: introduce this plugin row only.
+#
+# Do NOT put `profile` here. The provider profile is optional and lives in the
+# user layer (~/.dsh/profiles/<profile>/cordis.patch.yml), edited from
+# Settings → Models. An absent profile keeps the row dormant and addable; a
+# user-layer profile makes it configured and removable. A base-layer profile
+# would make the provider permanently configured with no delete button.
+- insert:
+    - id: llm-aliyun-model-router
+      name: "@local/llm-aliyun-model-router"

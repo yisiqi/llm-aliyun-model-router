@@ -1,0 +1,29 @@
+/* This card sits inside a stock Models card (row card or add card), which
+   already supplies the fill and padding. It only lays out its own sections. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* Hidden while the stock provider row is collapsed (no active edit). */
+.card[hidden] {
+  display: none;
+}
+
+/* The stock Models page only knows its two built-in adapter layouts, so for
+   this namespace it mounts a read-only "unknown layout" editor beside our
+   slot. This card is the real editor: hide that stock sibling on provider
+   rows. The add-provider draft keeps its own footer (its Cancel closes the
+   draft panel), so only <li> rows are matched here. */
+li [data-slot="settings.models.provider-card"]:has(> [data-aliyun-model-router-card]) + div {
+  display: none;
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}

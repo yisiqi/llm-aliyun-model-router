@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Alibaba Cloud ModelRouter adapter",
+    "description": "A configurable ModelRouter LLM route with in-page API Base URL, API key and model discovery, plus an advanced switch for OSS-backed image attachments or inline base64."
+  }
+}
