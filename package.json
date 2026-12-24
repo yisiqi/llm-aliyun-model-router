@@ -1,6 +1,6 @@
 {
   "name": "@local/llm-aliyun-model-router",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "专用阿里云 ModelRouter LLM 适配器：设置页可配置供应商、获取模型列表，可选独立 OSS 附件存储或内联 base64。",
